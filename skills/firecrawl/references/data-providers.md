@@ -30,5 +30,6 @@ text; `alexandria_library_read` reports what a call charged as `creditsCost`.
 Check the stated price and external effects against the user's request before
 execution; a capability priced over the user's limit does not fit. If
 access is unavailable or no capability fits, use
-`firecrawl_search` and page retrieval where suitable. Read the executed result
+`firecrawl_search` and page retrieval where suitable and their cost also fits
+the user's limit; otherwise say that no available route fits the request. Read the executed result
 before answering; a catalogue match alone does not supply the requested data.
