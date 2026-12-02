@@ -8,11 +8,12 @@
     {
       "name": "firecrawl",
       "source": "./",
-      "version": "2.10.0",
-      "description": "Search the web and get answers from the source. Ask about a company, a person, a law, an election, a research paper or a stock, and Firecrawl finds the provider that has it in Alexandria, its library of data sources, and shows where the answer came from. For everything else, it searches and reads the live web.",
+      "version": "2.13.0",
+      "description": "Search the web and get answers from the source. Ask about a company, a person, a law, an election, a research paper or a stock, and Firecrawl finds the provider that has it in Firecrawl Alexandria, its library of data sources, and shows where the answer came from. For everything else, it searches and reads the live web.",
       "skills": [
         "./skills/brand-identity",
         "./skills/business-contact-research",
+        "./skills/coupon-codes",
         "./skills/design",
         "./skills/enrich-lead",
         "./skills/fantasy-sports",

@@ -18,8 +18,12 @@ cap.
 - `missingContent` is the most important field: specific content you expected
   but did not find, one topic per entry. Entries are `{topic, description}`
   objects.
-- `good` needs a `valuableSources` entry; `partial` needs `valuableSources` or
-  `missingContent`; `bad` needs `missingContent` or `querySuggestions`.
-  `querySuggestions` is a string.
+- `good` needs a `valuableResults` or `valuableSources` entry; `partial` needs
+  one of those or `missingContent`; `bad` needs `missingContent` or
+  `querySuggestions`. `querySuggestions` is a string.
+- Mark every useful `web`, `images` or `news` result in `valuableResults` as
+  `{source, position}` copied from the result; results you do not list are
+  treated as not useful. Keep `valuableSources` for useful URLs that were not
+  among those results, and never list one result in both.
 - When a response reports `dailyCapReached: true`, feedback is still recorded
   but no longer refunds credits for the rest of the UTC day; keep sending it.

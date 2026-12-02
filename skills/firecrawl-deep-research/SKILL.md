@@ -6,7 +6,7 @@ license: ISC
 
 # Firecrawl Deep Research
 
-Adapt the investigation to the question and the evidence available. This plugin uses Firecrawl's search MCP connection, not the full suite. Resolve deferred tools through the host's tool discovery when needed and follow the live schemas; use only operations exposed by this connection. Never invent tools or translate CLI flags into tool arguments.
+Adapt the investigation to the question and the evidence available. These skills use Firecrawl's search MCP connection, not the full suite. Resolve deferred tools through the host's tool discovery when needed and follow the live schemas; use only operations exposed by this connection. Never invent tools.
 
 ## Frame the investigation
 

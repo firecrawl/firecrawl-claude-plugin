@@ -24,6 +24,7 @@ already collected; choosing a workflow does not require restarting retrieval.
 - **Extract a reference website's UI system:** `design`.
 - **Find and verify current job openings:** `job-postings`.
 - **Check or compare prices, plans, fees or deals, stock or reviews:** `prices-and-plans`.
+- **Find coupons, promo codes, discount codes or vouchers for a store:** `coupon-codes`.
 - **Find local businesses, their hours, reviews or directions:** `local-businesses`.
 - **Read or summarize a video or podcast transcript:** `video-transcripts`.
 - **Gather dated news coverage:** `news-coverage`.
@@ -71,6 +72,9 @@ does, capped by `maxCredits`.
   with work email on request. Use them before Alexandria people and company
   providers when the connection exposes them; `find-leads` and `enrich-lead`
   cover lead lists.
+- **Find or check job postings:** `jobs_search` finds openings by role, place
+  or company and checks whether supplied postings are still open; see
+  `job-postings`.
 - **Research across sources:** `firecrawl_agent` gathers structured data when
   the task spans sources or the URLs are not known. It spends credits, so use
   it only when search and page reads cannot cover the task, and pass the
