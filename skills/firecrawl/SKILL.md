@@ -84,8 +84,9 @@ does, capped by `maxCredits`.
   must end first, report the pending job ID and complete the requested output
   with `firecrawl_search` and `firecrawl_scrape`.
 - **Use Alexandria providers:** for structured records, inspect a matching
-  capability with `alexandria_library_search` when its contract is not already
-  available, then execute it through `alexandria_library_read`. See
+  capability with `alexandria_library_search`, sending one shell command as
+  `{"command": "grep -ril \"<term>\" /library | head -20"}`, when its contract
+  is not already available, then execute it through `alexandria_library_read`. See
   [data providers](references/data-providers.md) for discovery and execution.
 
 Choose only the operations needed to answer the request. The live tool schema
