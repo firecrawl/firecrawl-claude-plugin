@@ -25,6 +25,7 @@ already collected; choosing a workflow does not require restarting retrieval.
 - **Find and verify current job openings:** `job-postings`.
 - **Check or compare prices, plans, fees or deals, stock or reviews:** `prices-and-plans`.
 - **Find coupons, promo codes, discount codes or vouchers for a store:** `coupon-codes`.
+- **Find products to buy across stores, or the stores that sell one:** `shopping`.
 - **Find local businesses, their hours, reviews or directions:** `local-businesses`.
 - **Read or summarize a video or podcast transcript:** `video-transcripts`.
 - **Gather dated news coverage:** `news-coverage`.
