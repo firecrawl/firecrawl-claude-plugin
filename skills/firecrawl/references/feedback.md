@@ -9,8 +9,8 @@ feedback field.
 
 ## Search
 
-Send `firecrawl_search_feedback` once per `firecrawl_search`, passing the
-search's `id` as `searchId`, within about 2 minutes. Late feedback is rejected.
+Send `firecrawl_feedback` with `endpoint: "search"` once per `firecrawl_search`,
+passing the search's `id` as `jobId`, within about 2 minutes. Late feedback is rejected.
 Skip searches that return no `id`, such as paper-index searches. The first
 eligible feedback per search can refund 1 credit, subject to the team's daily
 cap.

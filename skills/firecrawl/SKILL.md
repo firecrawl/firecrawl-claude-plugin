@@ -100,8 +100,8 @@ invent tools.
 Send feedback after you've used the results (or decided they were useless). It
 does not block your main task.
 
-- **Search:** `firecrawl_search_feedback` with the search's `id`, within about
-  2 minutes. The first eligible feedback per search can refund 1 credit.
+- **Search:** `firecrawl_feedback` with `endpoint: "search"` and the search's
+  `id` as `jobId`, within about 2 minutes. The first eligible feedback per search can refund 1 credit.
 
 See [feedback](references/feedback.md) for fields and limits. If a feedback
 tool is unavailable or the team has opted out, skip it. If a call fails, retry
