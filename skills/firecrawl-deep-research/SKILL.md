@@ -26,6 +26,11 @@ When the user sets a credit cap, track returned usage across calls. Count aggreg
 
 ## Choose the evidence route
 
+For three or more independent searches or page reads, consider
+`firecrawl_batch_create` if available. Check for `firecrawl_batch_status`
+before submitting asynchronous work. If either tool is missing, make
+individual calls. Preserve each source URL and retry only confirmed failures.
+
 Use the method that best fills the most important gap, read the result, then decide the next step.
 
 | Needed evidence | Method |
